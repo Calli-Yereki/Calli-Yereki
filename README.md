@@ -5,12 +5,12 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on a CNC machine.
-- 🌱 I’m currently learning all about atomatization.
-- 👯 I’m looking to collaborate on international projects.
-- 🤔 I’m looking for help with the democratization of the technology.
-- 💬 Ask me about automatization.
+##- 🔭 I’m currently working on a CNC machine.
+##- 🌱 I’m currently learning all about atomatization.
+##- 👯 I’m looking to collaborate on international projects.
+##- 🤔 I’m looking for help with the democratization of the technology.
+##- 💬 Ask me about automatization.
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: I fucking love tacos de chorizo.
+##- ⚡ Fun fact: I fucking love tacos de chorizo.
 -->
